@@ -1,0 +1,22 @@
+# Compiled output
+out/
+
+# IDE files
+.idea/workspace.xml
+.idea/shelf/
+*.iws
+
+# MySQL data
+mysql_data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Terminal/Cursor files
+.cursor/
+
+# Personal files
+Details.txt
+Project password.txt
+new 2.txt
