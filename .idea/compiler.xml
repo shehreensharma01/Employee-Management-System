@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JavacConfiguration">
+    <option name="PROJECT_BYTECODE_VERSION" value="11" />
+    <module name="EmployeeManagementSystem" target="11" />
+  </component>
+</project>

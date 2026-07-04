@@ -130,11 +130,13 @@ public class LoginFrame extends JFrame {
         loginButton.setEnabled(false);
         loginButton.setText("Logging in...");
 
-        SwingWorker<Boolean, Void> worker = new SwingWorker
-                <Boolean, Void>() {
+        SwingWorker<Boolean, Void> worker = new SwingWorker<Boolean, Void>() {
+            @Override
             protected Boolean doInBackground() {
                 return adminDAO.authenticate(username, password);
             }
+
+            @Override
             protected void done() {
                 try {
                     if (get()) {
